@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OmniX — Your files, found and kept safe. Privately.</title>
-<meta name="description" content="OmniX finds any file on your Mac or your drives by what it means, checks that your backups, versions and private files are in order, and frees up space safely. No account, works offline, and everything stays on your Mac.">
+<meta name="description" content="OmniX finds any file on your Mac by what it means, shows where your space goes and frees it safely, and runs agents that take care of repeat jobs in Gmail, Google Drive, Notion and your Mac apps. Private by default, no account.">
 <meta name="theme-color" content="#f6f7f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111612" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="OmniX — Your files, found and kept safe. Privately.">
@@ -19,18 +19,22 @@
 <script src="site.js" defer></script>
 </head>
 <body>
+<script>document.documentElement.classList.add('type-pending'); try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('logo-intro') } catch (error) {}</script>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="logo" href="index.html" aria-label="Omnix home"><picture><source srcset="assets/omnix-mark@2x.png" media="(prefers-color-scheme: dark)"><img src="assets/omnix-mark-light@2x.png" alt="" width="33" height="26"></picture><span class="logo-name"><span class="logo-word">OmniX</span><span class="logo-tagline"><span>Instant search.</span><span>Effortless space.</span></span></span></a>
+    <a class="logo" href="index.html" aria-label="Omnix home"><picture><source srcset="assets/omnix-mark@2x.png" media="(prefers-color-scheme: dark)"><img src="assets/omnix-mark-light@2x.png" alt="" width="33" height="26"></picture><span class="logo-name"><span class="logo-word">OmniX</span><span class="logo-tagline"><span>Instant search.</span><span>Effortless agents.</span></span></span></a>
     <nav aria-label="Sections">
       <a href="#features">Files</a>
+      <a href="#agents">Agents</a>
       <a href="#privacy">Privacy</a>
       <a href="#install">Install</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="button small" data-download href="#install">Download</a>
+    <!-- The opening, as the app opens: in the middle of the bar, then it slides into the corner. -->
+    <div class="nav-intro" aria-hidden="true"><div class="nav-intro-stage"><img class="intro-eye" src="assets/splash/eye.png" alt="" draggable="false"><span class="intro-word"><span class="intro-o">O</span><span class="intro-mni-clip"><span class="intro-mni">mni</span></span></span><img class="intro-x" src="assets/splash/x.png" alt="" draggable="false"></div></div>
   </div>
 </header>
 
@@ -41,9 +45,9 @@
     <div class="glow" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <span class="pill"><span class="dot"></span> Free private beta · macOS</span>
-        <h1>Every file you have, found and kept safe, in one private place.</h1>
-        <p class="lede">Ask for a file the way you remember it and OmniX finds it, on your Mac or on an external drive. It checks that your backups, versions and private files are in order, shows where your space really goes, and frees it up safely, with every step undoable. <strong>Everything stays on your Mac.</strong></p>
+        <span class="pill"><span class="dot"></span> Free beta · macOS · now with agents</span>
+        <h1 class="typed" data-type="Every file you have, found and kept safe, in one private place." aria-label="Every file you have, found and kept safe, in one private place."><span class="typed-ghost" aria-hidden="true">Every file you have, found and kept safe, in one private place.</span><span class="typed-line" aria-hidden="true"><span class="typed-text">Every file you have, found and kept safe, in one private place.</span><span class="caret"></span></span></h1>
+        <p class="lede">Ask for a file the way you remember it and OmniX finds it, on your Mac or on an external drive. It checks that your backups, versions and private files are in order, shows where your space really goes and frees it up safely, and its agents take care of the jobs you repeat in Gmail, Notion and your Mac apps. <strong>Private by default: it all runs on your Mac.</strong></p>
         <div class="cta">
           <a class="button" data-download href="#install">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.4-.9-2.4-3.3zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
@@ -55,14 +59,14 @@
       </div>
 
       <!-- A live picture of the app (example files and numbers, not anyone's real ones) -->
-      <div class="window" role="img" aria-label="An example of the Omnix app: what fills the disk, a space map of it, answers from documents, expiry dates it noticed, and what is safe to clean up.">
+      <div class="window" role="img" aria-label="An example of the OmniX app: where the space is, answers from documents, expiry dates it noticed, what is safe to clean up, and an agent at work.">
         <div class="window-bar"><span></span><span></span><span></span><b>Omnix</b></div>
         <div class="window-body">
           <aside class="mini-side" aria-hidden="true">
             <div class="mini-brand"><picture><source srcset="assets/omnix-mark@2x.png" media="(prefers-color-scheme: dark)"><img src="assets/omnix-mark-light@2x.png" alt="" width="23" height="18"></picture><span class="logo-word">OmniX</span></div>
             <div class="mini-link" data-tab="storage">Storage <kbd>⌘1</kbd></div>
             <div class="mini-link on" data-tab="ask">Ask <kbd>⌘2</kbd></div>
-            <div class="mini-link" data-tab="cleanup">Clean up <kbd>⌘3</kbd></div>
+            <div class="mini-link" data-tab="agents">Agents <kbd>⌘3</kbd></div>
             <div class="mini-link" data-tab="settings">Settings <kbd>⌘,</kbd></div>
             <div class="mini-disk"><b>182 GB free</b><i><em style="width:64%"></em></i><small>of 512 GB</small></div>
           </aside>
@@ -169,7 +173,7 @@
               </div>
             </div>
             <!-- Clean up: what's safe to remove, and why -->
-            <div class="convo" data-convo data-name="cleanup" data-tab="cleanup" hidden>
+            <div class="convo" data-convo data-name="cleanup" data-tab="storage" hidden>
               <div class="panel-title">Clean up <small>example Mac</small></div>
               <div class="answer">
                 <span class="tag good">16.5 GB you can free, safely</span>
@@ -182,18 +186,31 @@
                 <small>Every item says why it’s safe. Undo is in the history.</small>
               </div>
             </div>
-            <!-- Storage: the space map -->
+            <!-- Storage: where the space is, each folder a bar coloured by what's safe to free -->
             <div class="convo" data-convo data-name="map" data-tab="storage" hidden>
-              <div class="panel-title">Space map <small>example Mac</small></div>
-              <div class="map-demo">
-                <svg class="mini-sunburst" viewBox="0 0 220 220" aria-hidden="true"><path d="M110.0,36.0 A74,74 0 0 1 164.6,160.0 L141.0,138.4 A42,42 0 0 0 110.0,68.0 Z" fill="#5d6470" class="tip"><title>Library</title></path><path d="M110.0,6.0 A104,104 0 0 1 164.6,21.5 L149.9,45.3 A76,76 0 0 0 110.0,34.0 Z" fill="#d39a2c" fill-opacity=".8"><title>Caches</title></path><path d="M164.6,21.5 A104,104 0 0 1 197.8,54.3 L174.2,69.3 A76,76 0 0 0 149.9,45.3 Z" fill="#4f9a5c" fill-opacity=".8"><title>Developer</title></path><path d="M197.8,54.3 A104,104 0 0 1 212.2,129.5 L184.7,124.2 A76,76 0 0 0 174.2,69.3 Z" fill="#5d6470" fill-opacity=".8"><title>App data</title></path><path d="M212.2,129.5 A104,104 0 0 1 190.1,176.3 L168.6,158.4 A76,76 0 0 0 184.7,124.2 Z" fill="#5d6470" fill-opacity=".8"><title>Containers</title></path><path d="M164.6,160.0 A74,74 0 0 1 86.3,180.1 L96.5,149.8 A42,42 0 0 0 141.0,138.4 Z" fill="#8a96a6" class="tip"><title>Movies</title></path><path d="M186.7,180.2 A104,104 0 0 1 157.8,202.4 L144.9,177.5 A76,76 0 0 0 166.1,161.3 Z" fill="#4a7fc1" fill-opacity=".8"><title>Screen recordings</title></path><path d="M157.8,202.4 A104,104 0 0 1 91.8,212.4 L96.7,184.8 A76,76 0 0 0 144.9,177.5 Z" fill="#8a96a6" fill-opacity=".8"><title>Trips</title></path><path d="M86.3,180.1 A74,74 0 0 1 38.1,127.5 L69.2,119.9 A42,42 0 0 0 96.5,149.8 Z" fill="#8a96a6"><title>Pictures</title></path><path d="M76.6,208.5 A104,104 0 0 1 11.9,144.6 L38.3,135.3 A76,76 0 0 0 85.6,182.0 Z" fill="#8a96a6" fill-opacity=".8"><title>Photos Library</title></path><path d="M38.1,127.5 A74,74 0 0 1 43.9,76.8 L72.5,91.2 A42,42 0 0 0 69.2,119.9 Z" fill="#8a96a6"><title>Projects</title></path><path d="M9.0,134.6 A104,104 0 0 1 6.0,108.7 L34.0,109.0 A76,76 0 0 0 36.2,128.0 Z" fill="#4f9a5c" fill-opacity=".8"><title>node_modules</title></path><path d="M6.0,108.7 A104,104 0 0 1 7.4,93.1 L35.0,97.6 A76,76 0 0 0 34.0,109.0 Z" fill="#4f9a5c" fill-opacity=".8"><title>builds</title></path><path d="M43.9,76.8 A74,74 0 0 1 65.0,51.2 L84.5,76.7 A42,42 0 0 0 72.5,91.2 Z" fill="#d39a2c"><title>Downloads</title></path><path d="M17.0,63.4 A104,104 0 0 1 29.9,43.7 L51.4,61.6 A76,76 0 0 0 42.1,75.9 Z" fill="#d39a2c" fill-opacity=".8"><title>Installers</title></path><path d="M65.0,51.2 A74,74 0 0 1 88.0,39.3 L97.5,69.9 A42,42 0 0 0 84.5,76.7 Z" fill="#d39a2c" class="tip"><title>.ollama</title></path><path d="M46.8,27.4 A104,104 0 0 1 79.1,10.7 L87.4,37.4 A76,76 0 0 0 63.8,49.7 Z" fill="#d39a2c" fill-opacity=".8"><title>AI models</title></path><path d="M88.0,39.3 A74,74 0 0 1 110.0,36.0 L110.0,68.0 A42,42 0 0 0 97.5,69.9 Z" fill="#8a96a6"><title>Documents</title></path><path d="M79.1,10.7 A104,104 0 0 1 86.7,8.6 L93.0,35.9 A76,76 0 0 0 87.4,37.4 Z" fill="#8a96a6" fill-opacity=".8"><title>Taxes</title></path><circle cx="110" cy="110" r="40" class="hole"/><text x="110" y="106">Home</text><text x="110" y="122" class="big">250 GB</text></svg>
-                <div class="map-demo-side">
-                  <span class="tag">Look here first</span>
-                  <p><b>.ollama</b> 14 GB · AI models not used in 8 months</p>
-                  <p><b>Screen recordings</b> 14 GB · can shrink to half</p>
-                  <p><b>Developer</b> 18 GB · Clean up can free it</p>
-                  <ul class="map-demo-legend"><li><i style="background:#4f9a5c"></i>Safe to clean</li><li><i style="background:#4a7fc1"></i>Can take less space</li><li><i style="background:#d39a2c"></i>Worth a look</li><li><i style="background:#8a96a6"></i>Yours</li><li><i style="background:#5d6470"></i>macOS and apps</li></ul>
-                </div>
+              <div class="panel-title">Where the space is <small>example Mac</small></div>
+              <div class="modes" aria-hidden="true"><span>Regular</span><span class="on">Where to free space</span><span>Type</span><span>Age</span></div>
+              <ul class="bars">
+                <li><span class="bar-name">Library <small>263,000 files · 18 GB safe to free</small></span><span class="bar"><i style="width:100%"><b style="width:28%;background:#4f9a5c"></b><b style="width:72%;background:#8a96a6"></b></i></span><b>63 GB</b></li>
+                <li><span class="bar-name">Projects <small>53,000 files · look here first</small></span><span class="bar"><i style="width:66%"><b style="width:45%;background:#4f9a5c"></b><b style="width:55%;background:#d39a2c"></b></i></span><b>41 GB</b></li>
+                <li><span class="bar-name">Movies <small>320 files</small></span><span class="bar"><i style="width:38%"><b style="width:100%;background:#8a96a6"></b></i></span><b>24 GB</b></li>
+                <li><span class="bar-name">Applications <small>78,600 files</small></span><span class="bar"><i style="width:17%"><b style="width:100%;background:#8a96a6"></b></i></span><b>11 GB</b></li>
+                <li><span class="bar-name">Downloads <small>1,200 files · old installers</small></span><span class="bar"><i style="width:11%"><b style="width:100%;background:#d39a2c"></b></i></span><b>7 GB</b></li>
+              </ul>
+              <ul class="map-demo-legend row"><li><i style="background:#4f9a5c"></i>Safe to free</li><li><i style="background:#d39a2c"></i>Worth a look</li><li><i style="background:#8a96a6"></i>Yours, macOS and apps</li></ul>
+            </div>
+            <!-- Agents: one at work -->
+            <div class="convo" data-convo data-name="agent" data-tab="agents" hidden>
+              <div class="panel-title">Agents <small>example</small></div>
+              <div class="bubble">Every morning, add a reminder for each unpaid bill in my Bills sheet</div>
+              <div class="answer">
+                <span class="tag good">Built on this Mac · tested on your sheet</span>
+                <ul class="checks">
+                  <li class="ok">Reads your Bills sheet <small>Google Sheets</small></li>
+                  <li class="ok">Keeps the ones not paid <small>Rent, Phone</small></li>
+                  <li class="ok">Adds a reminder for each <small>Reminders, due on the bill's date</small></li>
+                </ul>
+                <small>Runs every morning with no AI and nothing sent anywhere. Asks before changing anything until you let it act on its own.</small>
               </div>
             </div>
             <!-- Ask: what Omnix noticed -->
@@ -215,7 +232,7 @@
   <!-- Promise strip -->
   <section class="promise" aria-label="Promises">
     <div class="wrap promise-inner">
-      <span>No account</span><span>Works offline</span><span>AI that runs on your Mac</span><span>Nothing uploaded</span><span>Encrypted on your Mac</span><span>Nothing changes without your click</span>
+      <span>No account</span><span>Works offline</span><span>AI that runs on your Mac</span><span>Private by default</span><span>Encrypted on your Mac</span><span>Nothing changes without your click</span>
     </div>
   </section>
 
@@ -252,9 +269,9 @@
           <p>Your passport expires in 4 months? Omnix tells you, shows where it read it, and reminds you before it’s too late.</p>
         </article>
         <article class="card">
-          <div class="icon" aria-hidden="true">🗺️</div>
-          <h3>A map of your disk</h3>
-          <p>Your disk as rings, coloured by what’s safe to clean, by type or by age. It points out what to look at first, and shows the result before you clean.</p>
+          <div class="icon" aria-hidden="true">📊</div>
+          <h3>Where the space is</h3>
+          <p>Every file on your Mac, counted by the space it really takes. Each folder is a bar you can open, coloured by what’s safe to free, by type or by age, and OmniX points out what to look at first.</p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🧹</div>
@@ -290,17 +307,59 @@
     </div>
   </section>
 
+  <!-- Agents -->
+  <section class="section soft" id="agents">
+    <div class="wrap">
+      <p class="kicker">New · Agents</p>
+      <h2>Describe a job once. OmniX does it for you.</h2>
+      <p class="lede agents-lede">Write what you want in your own words. OmniX turns it into an agent that works across your apps, on a schedule or whenever you run it.</p>
+      <div class="examples agent-examples"><span>Every morning, trash new LinkedIn News emails</span><span>Add a reminder for each unpaid bill in my Bills sheet</span><span>Put tasks due this week on my calendar</span><span>Every Friday, add “Week done” to my Weekly notes doc</span><span>Move PDFs in my Downloads to Invoices</span></div>
+      <div class="grid agents-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔌</div>
+          <h3>Works with your apps</h3>
+          <p>Gmail, Google Drive, Docs and Sheets, Notion, Calendar, Reminders, Notes, Linear, GitHub and more, plus your files. You sign in on each service’s own page; OmniX never sees your passwords.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧪</div>
+          <h3>Test it before it runs</h3>
+          <p>Before you save an agent, Test shows exactly which emails, rows or files it would act on, using your real data. Nothing changes while you test.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⏱️</div>
+          <h3>Runs on its own</h3>
+          <p>Live (every minute), every few hours, or at a set time on chosen days, while your Mac is on. It does the same steps the same way every time.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔒</div>
+          <h3>Private by default</h3>
+          <p>Apple’s on-device model works out the steps once; after that each run needs no AI at all, so nothing from your email or files goes to an AI company, and runs cost nothing.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✋</div>
+          <h3>Asks before it changes things</h3>
+          <p>Every change waits for your OK until you let an agent act on its own, after a plain warning. Every step is in its history.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☁️</div>
+          <h3>A stronger AI, only if you choose</h3>
+          <p>For harder jobs you can let an agent think with your own Claude Code, Codex or AI key. Names, emails and other personal details are hidden before anything is sent.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- Privacy -->
   <section class="section dark" id="privacy">
     <div class="wrap privacy">
       <div>
         <p class="kicker">Privacy</p>
-        <h2>Your files never leave your Mac.</h2>
-        <p class="lede">Most AI tools send your documents to a server to read them. Omnix doesn’t. It has no account, never uploads anything, and does all of its reading and thinking on your Mac. It goes online only to check for updates, to send feedback you choose to send, and for a one-time anonymous count of users that you can turn off.</p>
+        <h2>Your files stay on your Mac.</h2>
+        <p class="lede">Most AI tools send your documents to a server to read them. OmniX doesn’t. It has no account, and does its reading and thinking on your Mac. It goes online to check for updates, to send feedback you choose to send, for a one-time anonymous count of users that you can turn off, and, for agents, to the services you connect, directly, with no OmniX server in between.</p>
         <a class="link light" href="privacy.html">Read the full privacy policy →</a>
       </div>
       <ul class="facts">
-        <li><b>On-device AI only.</b> Omnix’s own AI models (for meaning and pictures) are built into the app, and answers can use Apple’s on-device model. All of it runs on your Mac. Not ChatGPT, not any cloud AI.</li>
+        <li><b>On-device AI by default.</b> The AI models for meaning and pictures are built into the app, and answers and agents use Apple’s on-device model. All of it runs on your Mac. A cloud AI is used only if you choose one for an agent, and then without your personal details.</li>
         <li><b>Encrypted on your Mac.</b> What it saves for fast search is encrypted with a key in your Keychain, with sensitive information hidden.</li>
         <li><b>You’re in control.</b> Every move or delete shows a plan first, goes to the Trash, and can be undone. Photos, Notes and Mail are off until you turn them on.</li>
         <li><b>No tracking.</b> No ads, no automatic crash reports, nothing about what you search or open. The only count is a random number, sent once per Mac, so the developer knows how many Macs use Omnix; you can turn it off. This website has no trackers.</li>
@@ -335,8 +394,9 @@
             <tr><td>Finds pictures by what they show</td><td class="yes">Yes</td><td class="part">Photos app only</td><td class="part">Pictures you upload</td></tr>
             <tr><td>Reminds you before IDs and leases expire</td><td class="yes">Yes</td><td class="no">No</td><td class="no">No</td></tr>
             <tr><td>Answers with the quote and page</td><td class="yes">Yes</td><td class="no">No</td><td class="part">Yes, after upload</td></tr>
-            <tr><td>Safe-to-delete checks, cleanup and a disk map</td><td class="yes">Yes</td><td class="no">No</td><td class="no">No</td></tr>
-            <tr><td>Your documents stay on your Mac</td><td class="yes">Always</td><td class="yes">Yes</td><td class="no">Sent to servers</td></tr>
+            <tr><td>Safe-to-delete checks, cleanup and a breakdown of your space</td><td class="yes">Yes</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Agents for repeat jobs in Gmail, Notion and Mac apps</td><td class="yes">Yes, free and on your Mac</td><td class="no">No</td><td class="part">Yes, in the cloud, on a paid plan</td></tr>
+            <tr><td>Your documents stay on your Mac</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">Sent to servers</td></tr>
             <tr><td>Account needed</td><td class="yes">No</td><td class="yes">No</td><td class="no">Yes</td></tr>
           </tbody>
         </table>
@@ -358,7 +418,7 @@
         <li><b>Open the downloaded file</b> and drag <b>Omnix</b> into <b>Applications</b>.</li>
         <li><b>Open OmniX.</b> It’s signed and notarized by Apple, so it opens like any other app. The first time, macOS asks whether you want to open an app downloaded from the internet: click <b>Open</b>.</li>
         <li><b>Click Allow</b> when macOS asks about your Documents, Desktop, Downloads and iCloud Drive. That’s what lets Omnix search them.</li>
-        <li><b>Look around.</b> Omnix opens on Storage, with the space map. While it reads your files (a few minutes the first time), try Ask: “find my lease” or “when does my passport expire?”.</li>
+        <li><b>Look around.</b> OmniX opens on Storage: your disk, your largest files and where the space is. While it reads your files (a few minutes the first time), try Ask (“find my lease”) or make your first agent.</li>
       </ol>
     </div>
   </section>
@@ -369,7 +429,7 @@
       <div>
         <p class="kicker">Beta</p>
         <h2>Help shape Omnix.</h2>
-        <p>When an answer is wrong, tap <b>Wrong answer?</b> under it. To rate Omnix or report a problem, use <b>Settings › Rate Omnix or report a problem</b>. Either way, a short form opens in Omnix: what you write goes straight to the developer when you press Send, and nothing is kept on your Mac.</p>
+        <p>When an answer is wrong, tap <b>Wrong answer?</b> under it. To report a problem, use <b>Report a problem</b> at the top of any screen; to rate OmniX, use Settings. Either way, a short form opens in OmniX: what you write goes straight to the developer when you press Send, and nothing is kept on your Mac.</p>
       </div>
     </div>
   </section>
@@ -380,14 +440,15 @@
       <p class="kicker">FAQ</p>
       <h2>Questions.</h2>
       <details><summary>Is it free?</summary><p>Yes, while it’s in beta.</p></details>
-      <details><summary>Does Omnix use ChatGPT or send my files anywhere?</summary><p>No. It uses only Apple’s on-device model, which runs on your Mac. Omnix never sends your files or questions anywhere and has no account. It goes online only to check for updates, to send feedback when you press Send, and for a one-time anonymous count of users (a random number, nothing about you), each of which you can turn off. Search, safety checks and cleanup follow fixed rules and work even without Apple Intelligence.</p></details>
+      <details><summary>Does OmniX use ChatGPT or send my files anywhere?</summary><p>Not unless you choose to. Search, answers, cleanup and agents use Apple’s on-device model and the models built into the app, all on your Mac, and OmniX has no account. If you choose a cloud AI for an agent (your own Claude Code, Codex or AI key), it gets what that job needs, with names and other personal details hidden. OmniX also goes online to check for updates, to send feedback when you press Send, and for a one-time anonymous count of users (a random number, nothing about you), each of which you can turn off.</p></details>
+      <details><summary>What are agents?</summary><p>Jobs you describe in your own words, like “every morning, trash new LinkedIn News emails” or “add a reminder for each unpaid bill in my Bills sheet”. OmniX builds the steps on your Mac, shows you what it would do with Test, then runs them on their own, as often as you like. They ask before changing anything until you let them act on their own.</p></details>
       <details><summary>What does it save, and where?</summary><p>The text it has read, what your files mean, your chat, Clean up’s history and your undo history, in its own folder on your Mac (~/Library/Application Support/com.omnix.desktop), encrypted, with sensitive numbers hidden. You can delete any of it in Settings.</p></details>
       <details><summary>How do updates work?</summary><p>Once a day Omnix checks whether a newer version is out. If there is one, it shows “Update now”, and one click downloads, installs and restarts it. Your search, settings and history stay. The check sends nothing about you or your files, and you can turn it off in Settings.</p></details>
       <details><summary>Why is the download so big?</summary><p>About 700 MB, because the AI that understands your documents and pictures is built into the app instead of running on a server. That’s what lets it work offline and keep your files private.</p></details>
-      <details><summary>Does it search Google Drive, Dropbox or OneDrive?</summary><p>Yes, if you use their Mac apps: those apps keep a folder on your Mac, and Omnix searches it like any other folder. Files kept online only are found by name; Omnix never downloads them. Omnix doesn’t sign in to these services.</p></details>
-      <details><summary>Can it clean up my Gmail or Google Photos?</summary><p>No. Those live on Google’s servers, and Omnix never connects to them. To see what fills your Google storage, use Google’s own page at one.google.com/storage.</p></details>
+      <details><summary>Does it search Google Drive, Dropbox or OneDrive?</summary><p>Yes, if you use their Mac apps: those apps keep a folder on your Mac, and Omnix searches it like any other folder. Files kept online only are found by name; OmniX never downloads them. Search doesn’t sign in to these services; agents can work with Google Drive, Docs and Sheets if you connect them.</p></details>
+      <details><summary>Can it clean up my Gmail?</summary><p>Yes, with an agent: connect Gmail (with an app password you make at Google, never your real password) and describe the job, like “trash promotions older than a month, never from my bank”. Google Photos isn’t supported; to see what fills your Google storage, use Google’s own page at one.google.com/storage.</p></details>
       <details><summary>Does it look at my Photos library or Notes?</summary><p>Only if you turn them on in Settings, and macOS asks for your permission first. Omnix never changes your notes; anything it removes from Photos goes to Recently Deleted for 30 days.</p></details>
-      <details><summary>Can it delete my files by mistake?</summary><p>It never deletes on its own. Every change shows a plan first and waits for your click. Deleting means moving to the Trash, where you can put it back, and most changes have Undo.</p></details>
+      <details><summary>Can it delete my files by mistake?</summary><p>Not on its own. Every change shows a plan first and waits for your click; an agent asks too, until you choose to let it act on its own. Deleting files means moving them to the Trash, where you can put them back, and most changes have Undo.</p></details>
       <details><summary>Does it work on Intel Macs?</summary><p>Yes. The same download works on Apple silicon and Intel Macs, and updates arrive the same way. Apple Intelligence isn't available on Intel Macs, so answers from inside documents come from Omnix's own rules (dates, amounts, ID and receipt numbers and other labelled details); search, storage, cleanup and organizing work the same. The first read of your files takes longer on older Intel Macs.</p></details>
       <details><summary>Do I need Apple Intelligence?</summary><p>No. It makes some answers smarter (reading answers out of documents, custom checklists, planning long requests and chat); without it, Omnix's own rules still read dates, amounts and labelled details like ID and receipt numbers. Search by meaning, pictures, expiry dates, totals, cleanup and organizing all work without it.</p></details>
       <details><summary>How do I uninstall it?</summary><p>Quit Omnix, drag it from Applications to the Trash, and delete the folder ~/Library/Application Support/com.omnix.desktop. If you added it to Finder, also delete ~/Library/Services/Ask Omnix.workflow (or click Remove from Finder in Settings first).</p></details>
