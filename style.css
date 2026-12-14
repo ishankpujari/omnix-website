@@ -280,7 +280,7 @@ details summary { font-family: var(--serif); font-size: 20px; font-weight: 400; 
 .logo img, .mini-brand img { display: block; border-radius: 0; filter: none; }
 .logo-name { display: flex; flex-direction: column; line-height: 1.05; }
 .logo-word { letter-spacing: .01em; font-weight: 700; background: linear-gradient(90deg, #5c7422, #809c28); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.logo-tagline { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; color: #5c7422; font-size: 8.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.logo-tagline { display: flex; flex-direction: column; gap: 2px; margin-top: 2px; color: #5c7422; font-size: 8.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 @media (prefers-color-scheme: dark) {
   .logo-word { background-image: linear-gradient(90deg, #8fa83a, #d6ea70); }
   .logo-tagline { color: #8fa83a; }
@@ -391,3 +391,23 @@ body::before {
 /* Let the glow show through the sections that had their own fill. */
 .section.dark { background: color-mix(in srgb, var(--paper-2) 55%, transparent); }
 .card:hover { background: color-mix(in srgb, var(--card) 70%, transparent); }
+
+/* "Intelligence" spread across exactly the width of the name above it; "beyond your screen." under. */
+.logo-head { display: inline-grid; align-self: flex-start; }
+.logo-intel { display: flex; justify-content: space-between; width: 0; min-width: 100%; margin-top: 4px; color: #5c7422; font-size: 8.5px; font-weight: 600; text-transform: uppercase; line-height: 1.05; }
+@media (prefers-color-scheme: dark) { .logo-intel { color: #8fa83a; } }
+@media (max-width: 560px) { .logo-intel { display: none; } }
+
+/* The logo and name a little darker by day, so they stand out on the light page; and right for the
+   Day / Night switch too, whatever the Mac's own setting. */
+:root { --logo-from: #46601a; --logo-to: #688621; --logo-tag: #4a6219; --logo-img: brightness(.84) saturate(1.2); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="day"]) { --logo-from: #8fa83a; --logo-to: #d6ea70; --logo-tag: #8fa83a; --logo-img: none; }
+  /* Day chosen on a Mac in dark mode: the bright night logo, darkened for the light page. */
+  :root[data-theme="day"] { --logo-img: brightness(.6) saturate(1.35); }
+}
+:root[data-theme="night"] { --logo-from: #8fa83a; --logo-to: #d6ea70; --logo-tag: #8fa83a; --logo-img: none; }
+@media (prefers-color-scheme: light) { :root[data-theme="night"] { --logo-img: brightness(1.35) saturate(1.1); } }
+.logo-word { background-image: linear-gradient(90deg, var(--logo-from), var(--logo-to)) !important; }
+.logo-tagline, .logo-intel { color: var(--logo-tag) !important; }
+.logo picture img { filter: var(--logo-img); }
