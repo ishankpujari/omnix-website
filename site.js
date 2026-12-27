@@ -1,9 +1,9 @@
-// Omnix website. No trackers, no cookies, no requests to other sites.
+// OmniviX website. No trackers, no cookies, no requests to other sites.
 
 // ── Set these before publishing ────────────────────────────────────────────
-// The download: a GitHub Release asset named Omnix.dmg always works with "latest".
-const DOWNLOAD_URL = 'https://github.com/ishankpujari/omnix-website/releases/latest/download/Omnix.dmg'
-const VERSION = '0.4.5 beta'
+// The download: a GitHub Release asset named OmniviX.dmg always works with "latest".
+const DOWNLOAD_URL = 'https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg'
+const VERSION = '0.4.5'
 // ───────────────────────────────────────────────────────────────────────────
 
 const ready = !DOWNLOAD_URL.includes('YOUR-GITHUB-USERNAME')
@@ -13,39 +13,35 @@ for (const link of document.querySelectorAll('[data-download]')) {
 }
 for (const label of document.querySelectorAll('[data-version]')) label.textContent = `Version ${VERSION}`
 
+// The app picture shows a few examples in turn: questions, Storage and Clean up, with the
+// sidebar following along.
+const convos = [...document.querySelectorAll('[data-convo]')]
+const tabs = [...document.querySelectorAll('.mini-link[data-tab]')]
+const input = document.querySelector('[data-input]')
+// The order the app shows things in: Storage and where the space is first, then Ask (starting
+// with its example questions, and a chart), an agent, then Clean up.
+const names = ['storage', 'map', 'examples', 'lease', 'chart', 'agent', 'noticed', 'rent', 'picture', 'cleanup', 'plan', 'checklist']
+const order = names.map((name) => convos.findIndex((convo) => convo.dataset.name === name)).filter((index) => index >= 0)
 const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-
-// Keep the selected example still while someone reads the evidence.
-const example = document.querySelector('#example')
-if (example) {
-  const labels = {
-    lease: 'Find a lease date', noticed: 'Review deadlines', storage: 'Check disk usage',
-    cleanup: 'Preview cleanup', agent: 'Automate bill reminders', picture: 'Find a photo',
-    rent: 'Add up rent payments', map: 'Explore a storage map', chart: 'Chart disk usage',
-    plan: 'Find a work permit', checklist: 'Review a checklist', examples: 'Explore Ask',
-  }
-  const panel = document.querySelector('#example-window')
-  const views = [...panel.querySelectorAll('[data-convo]')]
-  for (const [key, label] of Object.entries(labels)) {
-    if (views.some(view => view.dataset.name === key)) example.add(new Option(label, key))
-  }
-  function showExample() {
-    const current = views.find(view => view.dataset.name === example.value)
-    if (!current) return
-    for (const view of views) view.hidden = view !== current
-    for (const tab of panel.querySelectorAll('.mini-link[data-tab]')) {
-      tab.classList.toggle('on', tab.dataset.tab === current.dataset.tab)
-    }
-    panel.querySelector('[data-input]').hidden = current.dataset.tab !== 'ask'
-    panel.setAttribute('aria-label', current.textContent.trim().replace(/\s+/g, ' '))
-  }
-  example.addEventListener('change', showExample)
-  document.querySelector('[data-next]').addEventListener('click', () => {
-    example.selectedIndex = (example.selectedIndex + 1) % example.length
-    showExample()
-  })
-  showExample()
-  example.closest('.demo-controls').hidden = false
+function show(convo) {
+  const tab = convo.dataset.tab || 'ask'
+  for (const link of tabs) link.classList.toggle('on', link.dataset.tab === tab)
+  if (input) input.hidden = tab !== 'ask'
+}
+// Start where the app starts: on Storage.
+for (const convo of convos) convo.hidden = convo !== convos[order[0]]
+if (convos[order[0]]) show(convos[order[0]])
+if (convos.length > 1 && !calm) {
+  let step = 0
+  setInterval(() => {
+    if (document.hidden) return
+    convos[order[step]].hidden = true
+    step = (step + 1) % order.length
+    const next = convos[order[step]]
+    next.classList.add('enter')
+    next.hidden = false
+    show(next)
+  }, 5200)
 }
 
 // The headline types itself out, once, after the opening (or straight away on later visits).

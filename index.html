@@ -9,15 +9,15 @@
 <meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="OmniviX for Mac — Find files, check deadlines and free up space">
 <meta property="og:description" content="Search documents and scans on your Mac, check answers against the original file and preview cleanup or recurring tasks before you approve them.">
-<meta property="og:image" content="https://ishankpujari.github.io/omnix-website/assets/og.png">
+<meta property="og:image" content="https://ishankpujari.github.io/omnix-website/assets/icon-256.png">
 <meta property="og:url" content="https://ishankpujari.github.io/omnix-website/">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script>try { const saved = localStorage.getItem('omnix-theme'); if (saved) document.documentElement.dataset.theme = saved } catch (error) {}</script>
-<script src="site.js" defer></script>
+<script src="site.js?v=045-brand" defer></script>
 </head>
 <body>
 <script>document.documentElement.classList.add('type-pending'); try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('logo-intro') } catch (error) {}</script>
@@ -25,7 +25,7 @@
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="logo" href="index.html" aria-label="OmniviX home"><picture><source srcset="assets/omnix-mark@2x.png" media="(prefers-color-scheme: dark)"><img src="assets/omnix-mark-light@2x.png" alt="" width="33" height="26"></picture><span class="logo-name"><span class="logo-head"><span class="logo-word">OmniviX</span><span class="logo-intel" aria-label="Intelligence"><span aria-hidden="true">I</span><span aria-hidden="true">n</span><span aria-hidden="true">t</span><span aria-hidden="true">e</span><span aria-hidden="true">l</span><span aria-hidden="true">l</span><span aria-hidden="true">i</span><span aria-hidden="true">g</span><span aria-hidden="true">e</span><span aria-hidden="true">n</span><span aria-hidden="true">c</span><span aria-hidden="true">e</span></span></span><span class="logo-tagline"><span>beyond your screen.</span></span></span></a>
-    <nav aria-label="Sections"><a href="#demo">Demo</a><a href="#notices">Deadlines</a><a href="#features">Files</a><a href="#agents">Agents</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+    <nav aria-label="Sections"><a href="#notices">Deadlines</a><a href="#features">Files</a><a href="#agents">Agents</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
     <div class="nav-end">
       <button type="button" class="theme" data-theme-toggle aria-label="Switch between day and night"><span data-day>Day</span> / <span data-night>Night</span></button>
       <a class="button small" data-download href="#install">Download</a>
@@ -38,10 +38,10 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="mono-label">OmniviX for Mac · Free beta</p>
+        <p class="mono-label">OmniviX for Mac</p>
         <h1 class="typed" data-type="Find the answer inside your files." aria-label="Find the answer inside your files."><span class="typed-ghost" aria-hidden="true">Find the answer inside your files.</span><span class="typed-line" aria-hidden="true"><span class="typed-text">Find the answer inside your files.</span><span class="caret"></span></span></h1>
         <p class="lede">Ask “When does my lease end?” OmniviX searches your Mac and shows the passage it found. You can also spot upcoming deadlines, free up space and automate routine tasks.</p>
-        <div class="cta"><a class="button" data-download href="#install">Download for Mac</a><a class="link" href="#demo">See examples →</a></div>
+        <div class="cta"><a class="button" data-download href="#install">Download for Mac</a><a class="link" href="#privacy">How privacy works →</a></div>
         <p class="fine">macOS 12 or later · Apple silicon and Intel · 729 MB<br>On-device agents require Apple Intelligence. <a class="link" href="#install">Install guide</a></p>
       </div>
       <figure class="ascii-logo">
@@ -50,22 +50,17 @@
     </div>
   </section>
   <section class="promise" aria-label="At a glance"><div class="wrap promise-inner"><span>No OmniviX account</span><span>Offline file search</span><span>Encrypted search index</span><span><a class="link" href="#privacy">What leaves your Mac?</a></span></div></section>
-  <section class="section see" id="demo">
+  <section class="section see">
     <div class="glow" aria-hidden="true"></div>
     <div class="wrap see-inner">
       <div class="see-copy">
-        <p class="mono-label">Interactive preview · Sample data</p>
-        <h2>See what you can ask.</h2>
-        <p class="lede">Choose an example to see how OmniviX finds a document, explains storage use or previews a task.</p>
-        <div class="demo-controls" hidden>
-          <label for="example">Example</label>
-          <select id="example" aria-controls="example-window"></select>
-          <button type="button" class="button small" data-next>Next →</button>
-        </div>
+        <p class="mono-label">Inside OmniviX</p>
+        <h2>From a question to the right file.</h2>
+        <p class="lede">Describe a file in <b>Ask</b>, see what’s filling your disk in <b>Storage</b>, or let <b>Agents</b> handle recurring tasks you approve.</p>
       </div>
       <div class="demo">
       <!-- A live picture of the app (example files and numbers, not anyone's real ones) -->
-      <div class="window" id="example-window" role="img" aria-live="polite" aria-label="An example of the OmniviX app: where the space is, answers from documents, expiry dates it noticed, what is safe to clean up, and an agent at work.">
+      <div class="window" id="example-window" role="img" aria-label="An example of the OmniviX app: where the space is, answers from documents, expiry dates it noticed, what is safe to clean up, and an agent at work.">
         <div class="window-bar"><span></span><span></span><span></span><b>OmniviX</b></div>
         <div class="window-body">
           <aside class="mini-side" aria-hidden="true">
@@ -219,7 +214,7 @@
                 <small>Runs every morning on your Mac. Asks before changing anything until you let it act on its own.</small>
               </div>
             </div>
-            <!-- Ask: what Omnix noticed -->
+            <!-- Ask: what OmniviX noticed -->
             <div class="convo" data-convo data-name="noticed" data-tab="ask" hidden>
               <div class="panel-title">What OmniviX noticed <small>example</small></div>
               <div class="answer noticed-demo">
@@ -290,22 +285,14 @@
       </ul>
     </div>
   </section>
-  <section class="section" id="preview">
-    <div class="wrap narrow">
-      <p class="mono-label">05 · In development · Separate from the public beta</p>
-      <h2>Pick up a conversation in another AI app.</h2>
-      <p class="lede">Imagine asking Codex, “What did we decide in Claude Code about the new checkout?” The development preview can search enabled chat histories on your Mac and share relevant excerpts with a connected assistant.</p>
-      <p>History capture and sharing have separate controls. Shared excerpts go to the receiving service. Availability depends on the app and the history it makes accessible.</p>
-    </div>
-  </section>
   <section class="section" id="install">
     <div class="wrap install">
       <div>
-        <p class="mono-label">06 · Install</p>
-        <h2>Install the free Mac beta.</h2>
+        <p class="mono-label">05 · Install</p>
+        <h2>Get OmniviX for Mac.</h2>
         <p class="lede">Search and cleanup work on Intel and Apple silicon Macs running macOS 12 or later. On-device agents and some document answers require Apple Intelligence.</p>
-        <a class="button" data-download href="#install">Download Omnix.dmg</a>
-        <p class="fine mono-label" data-version>Version 0.4.5 beta</p>
+        <a class="button" data-download href="#install">Download OmniviX.dmg</a>
+        <p class="fine mono-label" data-version>Version 0.4.5</p>
       </div>
       <ol class="install-steps">
         <li><b>Open the download</b> and drag OmniviX into Applications.</li>
@@ -319,8 +306,8 @@
     <div class="wrap narrow">
       <p class="mono-label">FAQ</p>
       <h2>Questions.</h2>
-      <details><summary>What’s included in the free beta?</summary><p>Local search, storage analysis and cleanup are free during beta. You don’t need an OmniviX account. Connected services and optional cloud AI may have their own fees.</p></details>
-      <details><summary>Can I use this with Claude or ChatGPT?</summary><p>You can use the public beta alongside either assistant to locate and check source documents. The <a href="#preview">cross-app history preview</a> is still in development.</p></details>
+      <details><summary>Is OmniviX free?</summary><p>Local search, storage analysis and cleanup are free in this version. You don’t need an OmniviX account. Connected services and optional cloud AI may have their own fees.</p></details>
+      <details><summary>Can I use this with Claude or ChatGPT?</summary><p>Yes. Use OmniviX to find the original file on your Mac and check the details before choosing what to share with your assistant.</p></details>
       <details><summary>Why can’t I find a particular file?</summary><p>Check folder permissions and allow time for the first scan. Files stored only in the cloud may appear by name without searchable text. Connect an external drive to search its contents.</p></details>
       <details><summary>Can I undo a change?</summary><p>Check the preview first. Supported changes have Undo, and files moved to the Trash can be restored until it’s emptied. Changes made through other services may be permanent.</p></details>
       <details><summary>Why is the installer about 729 MB?</summary><p>The download includes models for understanding documents and pictures locally.</p></details>
