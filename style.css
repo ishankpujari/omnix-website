@@ -411,3 +411,22 @@ body::before {
 .logo-word { background-image: linear-gradient(90deg, var(--logo-from), var(--logo-to)) !important; }
 .logo-tagline, .logo-intel { color: var(--logo-tag) !important; }
 .logo picture img { filter: var(--logo-img); }
+
+/* Keep section headings clear of the sticky navigation. */
+main section[id] { scroll-margin-top: 72px; }
+.demo-controls:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 24px; }
+.demo-controls label { flex-basis: 100%; font-size: 14px; font-weight: 600; }
+.demo-controls select { flex: 1; min-width: 0; color: var(--ink); background: var(--card); font: inherit; font-size: 16px; padding: 9px; border: 1px solid var(--line); border-radius: 5px; }
+.demo-controls button { cursor: pointer; border: 0; min-height: 44px; }
+.demo-controls :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#faq code { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .nav-inner, .nav-end { gap: 8px; }
+  .nav-end .button.small { padding-inline: 10px; }
+  .nav-end .theme { font-size: 10px; letter-spacing: 0; white-space: nowrap; }
+  .hero-inner, .see-inner, .install, .privacy, .window-body { grid-template-columns: minmax(0, 1fr); }
+  .hero .ascii-logo { max-width: 210px; }
+  .demo-controls select { flex-basis: 100%; }
+  .demo-controls button { width: 100%; justify-content: center; }
+  .footer nav { flex-wrap: wrap; gap: 12px; }
+}
