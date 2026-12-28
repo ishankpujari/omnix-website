@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script>try { const saved = localStorage.getItem('omnix-theme'); if (saved) document.documentElement.dataset.theme = saved } catch (error) {}</script>
-<script src="site.js?v=045-brand" defer></script>
+<script src="site.js?v=0.4.7" defer></script>
 </head>
 <body>
 <script>document.documentElement.classList.add('type-pending'); try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('logo-intro') } catch (error) {}</script>
@@ -25,10 +25,10 @@
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="logo" href="index.html" aria-label="OmniviX home"><picture><source srcset="assets/omnix-mark@2x.png" media="(prefers-color-scheme: dark)"><img src="assets/omnix-mark-light@2x.png" alt="" width="33" height="26"></picture><span class="logo-name"><span class="logo-head"><span class="logo-word">OmniviX</span><span class="logo-intel" aria-label="Intelligence"><span aria-hidden="true">I</span><span aria-hidden="true">n</span><span aria-hidden="true">t</span><span aria-hidden="true">e</span><span aria-hidden="true">l</span><span aria-hidden="true">l</span><span aria-hidden="true">i</span><span aria-hidden="true">g</span><span aria-hidden="true">e</span><span aria-hidden="true">n</span><span aria-hidden="true">c</span><span aria-hidden="true">e</span></span></span><span class="logo-tagline"><span>beyond your screen.</span></span></span></a>
-    <nav aria-label="Sections"><a href="#notices">Deadlines</a><a href="#features">Files</a><a href="#agents">Agents</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+    <nav aria-label="Sections"><a href="#notices">Deadlines</a><a href="#features">Files</a><a href="#agents">Automations</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
     <div class="nav-end">
       <button type="button" class="theme" data-theme-toggle aria-label="Switch between day and night"><span data-day>Day</span> / <span data-night>Night</span></button>
-      <a class="button small" data-download href="#install">Download</a>
+      <a class="button small" data-download href="https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg">Download</a>
     </div>
     <!-- The opening, as the app opens: in the middle of the bar, then it slides into the corner. -->
     <div class="nav-intro" aria-hidden="true"><div class="nav-intro-stage"><img class="intro-eye" src="assets/splash/eye.png" alt="" draggable="false"><span class="intro-word"><span class="intro-o">O</span><span class="intro-mni-clip"><span class="intro-mni">mnivi</span></span></span><img class="intro-x" src="assets/splash/x.png" alt="" draggable="false"></div></div>
@@ -40,9 +40,9 @@
       <div class="hero-copy">
         <p class="mono-label">OmniviX for Mac</p>
         <h1 class="typed" data-type="Find the answer inside your files." aria-label="Find the answer inside your files."><span class="typed-ghost" aria-hidden="true">Find the answer inside your files.</span><span class="typed-line" aria-hidden="true"><span class="typed-text">Find the answer inside your files.</span><span class="caret"></span></span></h1>
-        <p class="lede">Ask “When does my lease end?” OmniviX searches your Mac and shows the passage it found. You can also spot upcoming deadlines, free up space and automate routine tasks.</p>
-        <div class="cta"><a class="button" data-download href="#install">Download for Mac</a><a class="link" href="#privacy">How privacy works →</a></div>
-        <p class="fine">macOS 12 or later · Apple silicon and Intel · 729 MB<br>On-device agents require Apple Intelligence. <a class="link" href="#install">Install guide</a></p>
+        <p class="lede">Ask “When does my lease end?” OmniviX searches your Mac and shows the passage it found. With AI history enabled, you can also ask “Where did I leave off in Claude Code?”</p>
+        <div class="cta"><a class="button" data-download href="https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg">Download for Mac</a><a class="link" href="#privacy">How privacy works →</a></div>
+        <p class="fine">macOS 12 or later · Apple silicon and Intel<br>On-device agents require Apple Intelligence. <a class="link" href="#install">Install guide</a></p>
       </div>
       <figure class="ascii-logo">
         <canvas data-ascii role="img" aria-label="The OmniviX logo drawn in characters, slowly turning; drag to turn it"></canvas>
@@ -56,7 +56,7 @@
       <div class="see-copy">
         <p class="mono-label">Inside OmniviX</p>
         <h2>From a question to the right file.</h2>
-        <p class="lede">Describe a file in <b>Ask</b>, see what’s filling your disk in <b>Storage</b>, or let <b>Agents</b> handle recurring tasks you approve.</p>
+        <p class="lede">Describe a file in <b>Ask</b>, see what’s filling your disk in <b>Storage</b>, or open <b>Automations</b> from Ask to review recurring tasks.</p>
       </div>
       <div class="demo">
       <!-- A live picture of the app (example files and numbers, not anyone's real ones) -->
@@ -65,10 +65,10 @@
         <div class="window-body">
           <aside class="mini-side" aria-hidden="true">
             <div class="mini-brand"><picture><source srcset="assets/omnix-mark@2x.png" media="(prefers-color-scheme: dark)"><img src="assets/omnix-mark-light@2x.png" alt="" width="23" height="18"></picture><span class="logo-word">OmniviX</span></div>
-            <div class="mini-link" data-tab="storage">Storage <kbd>⌘1</kbd></div>
-            <div class="mini-link on" data-tab="ask">Ask <kbd>⌘2</kbd></div>
-            <div class="mini-link" data-tab="agents">Agents <kbd>⌘3</kbd></div>
-            <div class="mini-link" data-tab="settings">Settings <kbd>⌘,</kbd></div>
+            <div class="mini-link" data-tab="storage">Storage</div>
+            <div class="mini-link on" data-tab="ask">Ask</div>
+            <div class="mini-link" data-tab="activity">Activity</div>
+            <div class="mini-link" data-tab="settings">Settings</div>
             <div class="mini-disk"><b>182 GB free</b><i><em style="width:64%"></em></i><small>of 512 GB</small></div>
           </aside>
           <div class="mini-chat" aria-hidden="true">
@@ -201,8 +201,8 @@
               <ul class="map-demo-legend row"><li><i style="background:#4f9a5c"></i>Safe to free</li><li><i style="background:#d39a2c"></i>Worth a look</li><li><i style="background:#8a96a6"></i>Yours, macOS and apps</li></ul>
             </div>
             <!-- Agents: one at work -->
-            <div class="convo" data-convo data-name="agent" data-tab="agents" hidden>
-              <div class="panel-title">Agents <small>example</small></div>
+            <div class="convo" data-convo data-name="agent" data-tab="ask" hidden>
+              <div class="panel-title">Automations <small>example</small></div>
               <div class="bubble">Every morning, add a reminder for each unpaid bill in my Bills sheet</div>
               <div class="answer">
                 <span class="tag good">Built on this Mac · tested on your sheet</span>
@@ -250,17 +250,17 @@
         <article class="card"><h3>Search by description</h3><p>Press ⌥ Space and try “the contract I signed with my landlord.” You can search without remembering a filename.</p></article>
         <article class="card"><h3>Read scans and pictures</h3><p>Search text in a scanned receipt or look for a photo by describing what it shows.</p></article>
         <article class="card"><h3>Check the source</h3><p>Ask about a date or amount. When OmniviX finds supporting text, follow it back to the file.</p></article>
-        <article class="card"><h3>Explore storage</h3><p>Open a folder in the storage map to see which files take up the most space.</p></article>
-        <article class="card"><h3>Review cleanup suggestions</h3><p>Compare duplicates, old versions and caches. Check the suggested changes and select what to remove.</p></article>
+        <article class="card"><h3>Explore storage</h3><p>See which folders have grown since earlier measurements. Open the storage map to find the largest files inside.</p></article>
+        <article class="card"><h3>Review cleanup suggestions</h3><p>Review duplicates, caches and old editor extensions. Choose what to move to the Trash. Space returns when you empty it.</p></article>
         <article class="card"><h3>Organize in batches</h3><p>Try “Put my tax files in one folder.” Review the files and their destination before approving the move.</p></article>
       </div>
     </div>
   </section>
   <section class="section" id="agents">
     <div class="wrap">
-      <p class="mono-label">03 · Agents</p>
+      <p class="mono-label">03 · Automations</p>
       <h2>Give a recurring task to an agent.</h2>
-      <p class="lede">An agent is a job you describe in your own words. Test the plan on matching records, then decide when it runs and which changes need your approval.</p>
+      <p class="lede">In Ask, open Automations and describe a job in your own words. Test the plan on matching records, then decide when it runs and which changes need your approval.</p>
       <div class="examples agent-examples"><span>Move new receipts from Downloads to Documents/Receipts.</span><span>Every morning, add a reminder for each unpaid bill in my Google Sheet.</span></div>
       <div class="grid">
         <article class="card"><h3>Choose your apps</h3><p>Use Mac files, Calendar, Notes and Reminders. Connect Gmail, Notion, Google Drive, Docs or Sheets for online tasks. Google services need additional setup.</p></article>
@@ -279,6 +279,7 @@
       </div>
       <ul class="facts">
         <li><b>Folder access.</b> Choose which macOS access requests to allow. Search coverage depends on those permissions.</li>
+        <li><b>AI websites.</b> Choose Off, Only @OmniviX or The AI asks OmniviX for each site. Automatic mode sends matching notes without a preview. The site may keep them.</li>
         <li><b>Connected services.</b> Online tasks send requests and relevant data to the services you connect.</li>
         <li><b>Optional cloud AI.</b> A provider may receive instructions and excerpts from records. Redaction can miss sensitive details.</li>
         <li><b>Other network activity.</b> The app also uses the network for updates, optional feedback and a one-time user count.</li>
@@ -291,8 +292,8 @@
         <p class="mono-label">05 · Install</p>
         <h2>Get OmniviX for Mac.</h2>
         <p class="lede">Search and cleanup work on Intel and Apple silicon Macs running macOS 12 or later. On-device agents and some document answers require Apple Intelligence.</p>
-        <a class="button" data-download href="#install">Download OmniviX.dmg</a>
-        <p class="fine mono-label" data-version>Version 0.4.5</p>
+        <a class="button" data-download href="https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg">Download OmniviX.dmg</a>
+        <p class="fine mono-label" data-version>Version 0.4.7</p>
       </div>
       <ol class="install-steps">
         <li><b>Open the download</b> and drag OmniviX into Applications.</li>
@@ -307,10 +308,11 @@
       <p class="mono-label">FAQ</p>
       <h2>Questions.</h2>
       <details><summary>Is OmniviX free?</summary><p>Local search, storage analysis and cleanup are free in this version. You don’t need an OmniviX account. Connected services and optional cloud AI may have their own fees.</p></details>
-      <details><summary>Can I use this with Claude or ChatGPT?</summary><p>Yes. Use OmniviX to find the original file on your Mac and check the details before choosing what to share with your assistant.</p></details>
+      <details><summary>Can I use this with Claude or ChatGPT?</summary><p>Yes. Connect a supported AI app in Settings, or install the optional browser extension for ChatGPT and Claude on the web. Type <b>@OmniviX</b> to review matching notes before you send them. Automatic sharing requires separate approval.</p></details>
+      <details><summary>How do I stop sharing with an AI website?</summary><p>In Settings, choose <b>Off</b> for that site to stop lookups and new chat saves. Previously saved chats remain on your Mac. This does not remove messages already sent to the website.</p></details>
       <details><summary>Why can’t I find a particular file?</summary><p>Check folder permissions and allow time for the first scan. Files stored only in the cloud may appear by name without searchable text. Connect an external drive to search its contents.</p></details>
       <details><summary>Can I undo a change?</summary><p>Check the preview first. Supported changes have Undo, and files moved to the Trash can be restored until it’s emptied. Changes made through other services may be permanent.</p></details>
-      <details><summary>Why is the installer about 729 MB?</summary><p>The download includes models for understanding documents and pictures locally.</p></details>
+      <details><summary>What’s included in the download?</summary><p>The download includes models for understanding documents and pictures locally.</p></details>
       <details><summary>How do I report a problem?</summary><p>Use <b>Report a problem</b> in the app. For an incorrect response, select <b>Wrong answer?</b> below it. Leave personal details out of feedback.</p></details>
       <details><summary>How do I uninstall OmniviX?</summary><p>Remove the Finder integration in Settings if you enabled it. Quit OmniviX and move the app to the Trash. Local data remains in <code>~/Library/Application Support/com.omnix.desktop</code> until you remove it.</p></details>
     </div>
@@ -319,7 +321,7 @@
     <div class="wrap final-inner">
       <img class="final-icon" src="assets/icon-256.png" alt="" width="128" height="128">
       <h2>Start with a file you know.</h2>
-      <a class="final-button" data-download href="#install">Download for Mac</a>
+      <a class="final-button" data-download href="https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg">Download for Mac</a>
     </div>
   </section>
 </main>
