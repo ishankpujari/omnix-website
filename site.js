@@ -3,7 +3,7 @@
 // ── Set these before publishing ────────────────────────────────────────────
 // The download: a GitHub Release asset named OmniviX.dmg always works with "latest".
 const DOWNLOAD_URL = 'https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg'
-const VERSION = '0.4.7'
+const VERSION = '0.4.8'
 // ───────────────────────────────────────────────────────────────────────────
 
 const ready = !DOWNLOAD_URL.includes('YOUR-GITHUB-USERNAME')

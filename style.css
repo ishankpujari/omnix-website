@@ -303,10 +303,18 @@ details summary { font-family: var(--serif); font-size: 20px; font-weight: 400; 
 /* The opening (the same as the app's), small in the middle of the top bar; then the logo slides
    into the corner and the name and slogan appear. */
 @font-face { font-family: 'OmniX Wordmark'; src: url('assets/splash/Montserrat-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: block; }
-.nav-inner { position: relative; }
+/* Only the space before the first link belongs to the animated wordmark. */
+.nav-brand { flex: 1; position: relative; height: 100%; display: flex; align-items: center; overflow: clip; }
+.nav-brand .logo { flex: none; }
+.nav nav, .nav-end { flex: none; }
+@media (max-width: 360px) {
+  .nav-inner { width: calc(100% - 20px); }
+  .nav-brand .logo { gap: 5px; font-size: 16px; }
+  .nav-brand .intro-word { font-size: 20px; }
+}
 /* Bigger than the corner logo while it plays; it shrinks to the corner logo's size as it slides
    in. "Omni" sits to its left. */
-.nav-intro { display: none; position: absolute; left: calc(50% + 14px); top: 13px; width: 48px; height: 38px; transform-origin: 0 0; pointer-events: none; }
+.nav-intro { display: none; position: absolute; left: min(calc(50% + 32px), calc(100% - 50px)); top: 13px; width: 48px; height: 38px; transform-origin: 0 0; pointer-events: none; }
 html.logo-intro .nav-intro { display: block; }
 .nav-intro.sliding { transition: transform .9s cubic-bezier(.4, 0, .2, 1); }
 .nav-intro-stage { position: relative; width: 100%; height: 100%; }
