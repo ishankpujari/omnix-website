@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css?v=nav2">
 <script>try { const saved = localStorage.getItem('omnix-theme'); if (saved) document.documentElement.dataset.theme = saved } catch (error) {}</script>
-<script src="site.js?v=0.4.8" defer></script>
+<script src="site.js?v=0.4.10" defer></script>
 </head>
 <body>
 <script>document.documentElement.classList.add('type-pending'); try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('logo-intro') } catch (error) {}</script>
@@ -280,7 +280,7 @@
       </div>
       <ul class="facts">
         <li><b>Folder access.</b> Choose which macOS access requests to allow. Search coverage depends on those permissions.</li>
-        <li><b>AI websites.</b> Choose Off, Only @OmniviX or The AI asks OmniviX for each site. Automatic mode sends matching notes without a preview. The site may keep them.</li>
+        <li><b>AI websites.</b> Choose Off, Only @OmniviX or The AI asks OmniviX for each site. With 0.4.10 and extension 1.8.1, you review notes before sharing. Detected sensitive requests and notes are blocked. Filters can miss details. Ask private questions in the Mac app.</li>
         <li><b>Connected services.</b> Online tasks send requests and relevant data to the services you connect.</li>
         <li><b>Optional cloud AI.</b> A provider may receive instructions and excerpts from records. Redaction can miss sensitive details.</li>
         <li><b>Other network activity.</b> The app also uses the network for updates, optional feedback and a one-time user count.</li>
@@ -294,7 +294,7 @@
         <h2>Get OmniviX for Mac.</h2>
         <p class="lede">Search and cleanup work on Intel and Apple silicon Macs running macOS 12 or later. On-device agents and some document answers require Apple Intelligence.</p>
         <a class="button" data-download href="https://github.com/ishankpujari/omnix-website/releases/latest/download/OmniviX.dmg">Download OmniviX.dmg</a>
-        <p class="fine mono-label" data-version>Version 0.4.8</p>
+        <p class="fine mono-label" data-version>Version 0.4.10</p>
       </div>
       <ol class="install-steps">
         <li><b>Open the download</b> and drag OmniviX into Applications.</li>
@@ -309,7 +309,7 @@
       <p class="mono-label">FAQ</p>
       <h2>Questions.</h2>
       <details><summary>Is OmniviX free?</summary><p>Local search, storage analysis and cleanup are free in this version. You don’t need an OmniviX account. Connected services and optional cloud AI may have their own fees.</p></details>
-      <details><summary>Can I use this with Claude or ChatGPT?</summary><p>Yes. Connect a supported AI app in Settings, or install the optional browser extension for ChatGPT and Claude on the web. Type <b>@OmniviX</b> to review matching notes before you send them. Automatic sharing requires separate approval.</p></details>
+      <details><summary>Can I use this with Claude or ChatGPT?</summary><p>Yes. Connect a supported AI app in Settings, or install the optional browser extension for ChatGPT and Claude on the web. Type <b>@OmniviX</b> with a question, then open the extension to review the notes. Check the account before approving. The website can read and retain anything added to a draft.</p></details>
       <details><summary>How do I stop sharing with an AI website?</summary><p>In Settings, choose <b>Off</b> for that site to stop lookups and new chat saves. Previously saved chats remain on your Mac. This does not remove messages already sent to the website.</p></details>
       <details><summary>Why can’t I find a particular file?</summary><p>Check folder permissions and allow time for the first scan. Files stored only in the cloud may appear by name without searchable text. Connect an external drive to search its contents.</p></details>
       <details><summary>Can I undo a change?</summary><p>Check the preview first. Supported changes have Undo, and files moved to the Trash can be restored until it’s emptied. Changes made through other services may be permanent.</p></details>
